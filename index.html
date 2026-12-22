@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Link Vault — Privacy Policy | سياسة الخصوصية</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #0f766e;
+      --accent-text: #ffffff;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1120;
+        --surface: #111827;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #1e293b;
+        --accent: #14b8a6;
+        --accent-text: #042f2e;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Arabic", Tahoma, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 24px 16px 48px;
+    }
+
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 24px;
+    }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 16px;
+      margin-bottom: 24px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 1.65rem;
+      line-height: 1.3;
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      gap: 8px;
+    }
+
+    .lang-btn {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--text);
+      border-radius: 999px;
+      padding: 6px 14px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .lang-btn[aria-pressed="true"] {
+      background-color: var(--accent);
+      border-color: var(--accent);
+      color: var(--accent-text);
+    }
+
+    .lang-btn:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    .meta {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin: 0 0 20px;
+    }
+
+    .intro {
+      font-size: 1.05rem;
+      margin: 0 0 24px;
+    }
+
+    section {
+      margin-bottom: 22px;
+    }
+
+    h2 {
+      font-size: 1.12rem;
+      margin: 0 0 6px;
+    }
+
+    p {
+      margin: 0;
+      color: var(--text);
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+
+    [hidden] {
+      display: none !important;
+    }
+
+    @media (min-width: 640px) {
+      main {
+        padding: 36px 40px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1 id="page-title">Link Vault — Privacy Policy</h1>
+      <div class="lang-switch" role="group" aria-label="Language selector">
+        <button type="button" class="lang-btn" id="btn-en" aria-pressed="true" onclick="setLang('en')">English</button>
+        <button type="button" class="lang-btn" id="btn-ar" aria-pressed="false" onclick="setLang('ar')">العربية</button>
+      </div>
+    </header>
+
+    <article id="content-en" lang="en" dir="ltr">
+      <p class="meta"><strong>App:</strong> Link Vault &middot; <strong>Developer:</strong> Alhasan DevMind &middot; <strong>Last updated:</strong> December 22, 2026</p>
+      <p class="intro">Link Vault is a local-first, offline bookmark vault. Your saved links and data are stored on your device and are not sent to developer-operated servers.</p>
+
+      <section>
+        <h2>1. Local data storage</h2>
+        <p>Links, categories, tags, favorites, visit counts, and app preferences are stored locally on your device. Link Vault does not collect personal data, analytics, tracking telemetry, or advertising identifiers.</p>
+      </section>
+
+      <section>
+        <h2>2. Encryption &amp; secure storage</h2>
+        <p>Your local database is encrypted using SQLCipher, and sensitive keys (such as the database key, PIN hash, and diagnostic log key) are stored using Android secure storage (EncryptedSharedPreferences). Optional PIN and biometric locks run locally on your device.</p>
+      </section>
+
+      <section>
+        <h2>3. Local backups &amp; restore</h2>
+        <p>Local backup files (.lkb) are encrypted with AES-256-GCM using a key derived via PBKDF2-HMAC-SHA256 from a password you choose. This version does not provide cloud backup or automatic server synchronization, and lost backup passwords cannot be recovered.</p>
+      </section>
+
+      <section>
+        <h2>4. Sharing &amp; opening links</h2>
+        <p>You can deliberately share links, exported files, or backups through Android's system share sheet. Opening a saved link transfers you to your external browser or target app, and destination websites are governed by their own privacy policies.</p>
+      </section>
+
+      <section>
+        <h2>5. Crash logs &amp; diagnostics</h2>
+        <p>Crash logs are stored locally in encrypted form and are never sent automatically. Before any voluntary export, sensitive details such as URLs, tokens, and credentials are redacted and shown to you in a preview dialog; logs are only shared if you confirm and choose a destination app.</p>
+      </section>
+
+      <section>
+        <h2>6. Data deletion &amp; retention</h2>
+        <p>Moving a link to Trash marks it for deletion and retains it for up to 30 days before automatic purge, or you can permanently delete items at any time from Trash. Uninstalling the app removes data stored inside the app's private local storage, while backup or export files you saved elsewhere on your device remain until you delete them.</p>
+      </section>
+
+      <section>
+        <h2>7. Network &amp; third-party services</h2>
+        <p>Link Vault does not operate external servers or transmit your saved data over the network. External services are only involved when you explicitly choose to open a link or share content to another app. Link Vault does not sell or share your data with third parties, advertisers, or analytics providers.</p>
+      </section>
+
+      <section>
+        <h2>8. Security limitations</h2>
+        <p>While local encryption and app locks help protect your information, no software or device storage can guarantee absolute security or immunity from data loss—for example, if a device is compromised or unbacked-up data is lost.</p>
+      </section>
+
+      <section>
+        <h2>9. Developer &amp; contact</h2>
+        <p>Developer: Alhasan DevMind<br />Email: <a href="mailto:alhasan.devmind@gmail.com">alhasan.devmind@gmail.com</a></p>
+      </section>
+    </article>
+
+    <article id="content-ar" lang="ar" dir="rtl" hidden>
+      <p class="meta"><strong>التطبيق:</strong> Link Vault &middot; <strong>المطوّر:</strong> Alhasan DevMind &middot; <strong>آخر تحديث:</strong> 22 ديسمبر 2026</p>
+      <p class="intro">Link Vault تطبيق محلي لحفظ الروابط ويعمل دون اتصال بالإنترنت. تُخزَّن روابطك وبياناتك على جهازك ولا تُرسَل إلى خوادم يديرها المطوّر.</p>
+
+      <section>
+        <h2>1. تخزين البيانات محلياً</h2>
+        <p>تُخزَّن الروابط والتصنيفات والوسوم والمفضلة وإحصائيات الزيارات وتفضيلات التطبيق محلياً على جهازك. لا يجمع Link Vault أي بيانات شخصية أو تحليلات أو تتبع أو معرّفات إعلانية.</p>
+      </section>
+
+      <section>
+        <h2>2. التشفير والتخزين الآمن</h2>
+        <p>قاعدة البيانات المحلية مشفّرة باستخدام SQLCipher، وتُحفظ المفاتيح الحساسة (مثل مفتاح قاعدة البيانات وبصمة رمز PIN ومفتاح سجلات الأعطال) عبر التخزين الآمن في أندرويد (EncryptedSharedPreferences). يعمل قفل PIN والبصمة اختيارياً ومحلياً على جهازك.</p>
+      </section>
+
+      <section>
+        <h2>3. النسخ الاحتياطي المحلي والاستعادة</h2>
+        <p>تُشفَّر ملفات النسخ الاحتياطية المحلية (.lkb) بمعيار AES-256-GCM باستخدام مفتاح مشتق عبر PBKDF2-HMAC-SHA256 من كلمة مرور تختارها أنت. لا يوفر هذا الإصدار نسخاً احتياطياً سحابياً أو مزامنة تلقائية مع أي خادم، ولا يمكن استعادة كلمات المرور المفقودة.</p>
+      </section>
+
+      <section>
+        <h2>4. مشاركة الروابط وفتحها</h2>
+        <p>يمكنك مشاركة الروابط أو الملفات المصدّرة أو النسخ الاحتياطية عمداً عبر واجهة المشاركة في أندرويد. عند فتح رابط محفوظ، ينتقل بك إلى المتصفح الخارجي أو التطبيق المستهدف، وتخضع المواقع الخارجية لسياسات الخصوصية الخاصة بها.</p>
+      </section>
+
+      <section>
+        <h2>5. سجلات الأعطال والتشخيص</h2>
+        <p>تُحفظ سجلات الأعطال محلياً بصيغة مشفّرة ولا تُرسَل تلقائياً أبداً. قبل أي تصدير طوعي، تُنقّح البيانات الحساسة (مثل الروابط والرموز السرية وبيانات الاعتماد) وتُعرَض لك في نافذة معاينة؛ ولا تُشارك السجلات إلا إذا أكدت ذلك واخترت تطبيق الوجهة.</p>
+      </section>
+
+      <section>
+        <h2>6. حذف البيانات والاحتفاظ بها</h2>
+        <p>نقل الرابط إلى سلة المهملات يضعه قيد الحذف ويحتفظ به لمدة تصل إلى 30 يوماً قبل الحذف التلقائي، ويمكنك حذف العناصر نهائياً في أي وقت من سلة المهملات. يؤدي إلغاء تثبيت التطبيق إلى إزالة البيانات المخزّنة داخل مساحة التخزين المحلية الخاصة بالتطبيق، بينما تبقى ملفات النسخ الاحتياطي أو التصدير التي حفظتها في مكان آخر على جهازك حتى تحذفها.</p>
+      </section>
+
+      <section>
+        <h2>7. الشبكة والأطراف الثالثة</h2>
+        <p>لا يشغّل التطبيق خوادم خارجية ولا يرسل بياناتك المحفوظة عبر الشبكة. لا تتدخل خدمات خارجية إلا عندما تختار أنت صراحةً فتح رابط أو مشاركة محتوى إلى تطبيق آخر. لا يبيع Link Vault بياناتك ولا يشاركها مع أي طرف ثالث أو معلنين أو مزوّدي تحليلات.</p>
+      </section>
+
+      <section>
+        <h2>8. حدود الأمان</h2>
+        <p>رغم أن التشفير المحلي وأقفال الحماية تساعد في حماية بياناتك، لا يمكن لأي برنامج أو وحدة تخزين ضمان أمان مطلق أو الحصانة التامة من فقدان البيانات—مثلاً في حال اختراق الجهاز أو فقدان النسخ الاحتياطية.</p>
+      </section>
+
+      <section>
+        <h2>9. المطوّر والتواصل</h2>
+        <p>المطوّر: Alhasan DevMind<br />البريد الإلكتروني: <a href="mailto:alhasan.devmind@gmail.com">alhasan.devmind@gmail.com</a></p>
+      </section>
+    </article>
+  </main>
+
+  <script>
+    function setLang(lang) {
+      var isAr = lang === 'ar';
+      document.documentElement.lang = isAr ? 'ar' : 'en';
+      document.documentElement.dir = isAr ? 'rtl' : 'ltr';
+      document.getElementById('page-title').textContent = isAr
+        ? 'Link Vault — سياسة الخصوصية'
+        : 'Link Vault — Privacy Policy';
+      document.getElementById('content-en').hidden = isAr;
+      document.getElementById('content-ar').hidden = !isAr;
+      document.getElementById('btn-en').setAttribute('aria-pressed', String(!isAr));
+      document.getElementById('btn-ar').setAttribute('aria-pressed', String(isAr));
+    }
+  </script>
+</body>
+</html>
